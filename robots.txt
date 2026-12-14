@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://coveladygazebo17.github.io/gta-v-mod-toggle-save-manager/sitemap.xml
